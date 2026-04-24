@@ -35,7 +35,7 @@ public class ButlerInfoPlugin extends Plugin
         // Object IDs used to detect if the player is currently inside a Player-Owned House (POH).
         static final Set<Integer> POH_DETECTION_OBJECT_IDS = ImmutableSet.of(
                 13197, 13198, 13199, // GILDED_ALTAR_IDS
-                4525, // EXIT_PORTAL_ID
+                4525, 60789, // EXIT_PORTAL_ID (+ Annihilation variant)
                 29146, // TIP JAR
 
                 4529, // Dungeon Entrance
